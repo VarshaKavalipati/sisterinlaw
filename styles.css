@@ -103,3 +103,17 @@ body {
   color: #444;
 }
 
+.music-control {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+
+.music-control button {
+  background: #bb377d;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+}

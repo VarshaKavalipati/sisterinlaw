@@ -9,3 +9,13 @@ function login() {
       "Oops! Only special people know the secret 😉";
   }
 }
+const music = document.getElementById("bg-music");
+
+function toggleMusic() {
+  if (music.paused) {
+    music.play();
+  } else {
+    music.pause();
+  }
+}
+
